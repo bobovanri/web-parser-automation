@@ -1,0 +1,52 @@
+{
+  "sites": [
+    {
+      "name": "Habr - IT новости",
+      "url": "https://habr.com/ru/news/",
+      "type": "news",
+      "enabled": true,
+      "config": {
+        "container_selector": "article.tm-articles-list__item",
+        "title_selector": "h2.tm-title a span",
+        "desc_selector": ".article-formatted-body",
+        "link_selector": "h2.tm-title a",
+        "date_selector": "time",
+        "limit": 15
+      }
+    },
+    {
+      "name": "RBC - Экономика",
+      "url": "https://www.rbc.ru/economics/",
+      "type": "news",
+      "enabled": true,
+      "config": {
+        "container_selector": ".item__wrap",
+        "title_selector": ".item__title",
+        "desc_selector": ".item__text",
+        "link_selector": "a",
+        "date_selector": ".item__date",
+        "limit": 10
+      }
+    },
+    {
+      "name": "DNS Shop - Смартфоны",
+      "url": "https://www.dns-shop.ru/catalog/17a8a01d16404e77/smartfony/",
+      "type": "ecommerce",
+      "enabled": true,
+      "config": {
+        "product_selector": ".catalog-product",
+        "name_selector": ".catalog-product__name",
+        "price_selector": ".product-buy__price",
+        "old_price_selector": ".product-buy__prev",
+        "link_selector": "a.catalog-product__name",
+        "limit": 20
+      }
+    }
+  ],
+  "settings": {
+    "max_retries": 3,
+    "timeout": 30,
+    "delay_between_requests": 2,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  }
+}
